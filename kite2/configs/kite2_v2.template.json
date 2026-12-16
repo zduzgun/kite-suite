@@ -1,0 +1,20 @@
+{
+    "rank_by": "confidence_score",
+    "max_parallel_samples": 5,
+    "sampling_steps": 30,
+    "recycling_steps": 1,
+    "step_scale": 1.5,
+    "refine": "none",
+    "pocket_condition": true,
+    "diffusion_samples": 10,
+    "crop_max_atoms": 2048,
+    "guidance": "physical",
+    "crop_max_tokens": 256,
+    "crop_max_tokens_protein": 200,
+    "mode": "inpaint",
+    "use_kernels": true,
+    "crop_neighborhood": 10,
+    "rescore": "chemplp_flip",
+    "weights_cache": "<ağırlık klasörünün mutlak yolu; tools/ft_pilot_gate.py make-config yazar>",
+    "weights_sha256": "<state_dict.pt SHA256; make-config hesaplar>"
+}

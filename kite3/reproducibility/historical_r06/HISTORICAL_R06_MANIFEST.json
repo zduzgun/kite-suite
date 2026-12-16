@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "KITE3_HISTORICAL_R06_SPEED_HARNESS_MANIFEST",
+  "validation_status": "historical_original_runner_supplied_requires_relocation_and_hardware_adaptation",
+  "portable_runner_validated": false,
+  "preserved_verbatim_from_campaign": "03_wp3_raw_dev_numerical_c1a_and_speed",
+  "reference_workstation_setup": {
+    "os": "Windows 11 + WSL2 Ubuntu Linux",
+    "cpu": "13th Gen Intel Core i9-13900HX (8 P-cores isolated via affinity mask 0x00005555: logical CPUs [0, 2, 4, 6, 8, 10, 12, 14]; 4 workers x 2 Rayon threads for Stage-1 native C1/A)",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU (8188 MiB VRAM; 8 concurrent GPU/CPU --score_only workers with --cpu 1 in WSL2 for HYBRID_1, HYBRID_2, and GPU_1)",
+    "fixed_seed": 20261201,
+    "stratified_complexes_count": 96
+  },
+  "adaptation_requirements_note": "These 5 Python scripts are supplied verbatim (byte-identical to the historical WP3 R06 campaign) for complete methodological transparency and auditability. Because they preserve original campaign-time absolute Windows/WSL paths, CPU affinity mask 0x00005555, and workstation precondition gates (e.g. HEAVY_COMPUTE_DONE.json), they are NOT directly relocatable portable CLI runners and require path/affinity adaptation before execution on another machine. For portable functional execution, use launcher/kite3_cli.py batch recipes emitted by reproducibility/scripts/run_fresh_benchmark_recipes.py (noting that separate-stage batch_wall_seconds must not be conflated with contiguous 4x2+8GPU E2E makespan). All original measured R06 timers and logs are archived in r06-speed96-v1.0.0-bfhc01-raw-telemetry-and-logs.tar.gz and replayed in Path 1.",
+  "files": [
+    {
+      "filename": "phase3b_run_controlled_speed_benchmark.py",
+      "relpath": "reproducibility/historical_r06/phase3b_run_controlled_speed_benchmark.py",
+      "bytes": 45377,
+      "sha256": "e5ad73c645ffda522e2e938dbc019fdd3a20b5dd209d70d339829bf37f0102a6",
+      "role": "Original Windows/WSL2 controlled 96-complex speed benchmark harness for CPU/GPU arms (seed 20261201, 0x00005555 8 P-core isolation)."
+    },
+    {
+      "filename": "phase3b_run_hybrid_contiguous_e2e_and_merge.py",
+      "relpath": "reproducibility/historical_r06/phase3b_run_hybrid_contiguous_e2e_and_merge.py",
+      "bytes": 43268,
+      "sha256": "816b5230361040911cb806ace9ee7471e854d86df4ec575f8e3c45c19f00319b",
+      "role": "Original Windows/WSL2 contiguous end-to-end hybrid orchestrator (4x2 P-core native Stage-1 + 8-worker WSL2 GPU GNINA --score_only Stage-2) for HYBRID_1 and HYBRID_2."
+    },
+    {
+      "filename": "phase3b_wsl_hybrid_contiguous_e2e_helper.py",
+      "relpath": "reproducibility/historical_r06/phase3b_wsl_hybrid_contiguous_e2e_helper.py",
+      "bytes": 27052,
+      "sha256": "0e89417fb8b8d9de24b7372f893c27e8262cb5a646a3c9873d426a207cc3df34",
+      "role": "Original WSL2 Linux helper invoked by phase3b_run_hybrid_contiguous_e2e_and_merge.py for 8-worker GPU Stage-2 pool preparation, GNINA --score_only rescoring, and select-b3 NMS."
+    },
+    {
+      "filename": "phase3b_wsl_speed_helper.py",
+      "relpath": "reproducibility/historical_r06/phase3b_wsl_speed_helper.py",
+      "bytes": 50105,
+      "sha256": "de3b855a20283fdd1593c0591b37ac71016634533efe603ad8399aaec71665da",
+      "role": "Original WSL2 Linux helper for standalone WSL AutoDock Vina 1.2.7 (CPU_4) and standalone GNINA 1.3.3 CPU/GPU speed arms (CPU_3, GPU_1)."
+    },
+    {
+      "filename": "phase3b_posthoc_metadata_and_adapter_fixes.py",
+      "relpath": "reproducibility/historical_r06/phase3b_posthoc_metadata_and_adapter_fixes.py",
+      "bytes": 52056,
+      "sha256": "ed1abc47741dc0483799e0372bde330f28954156c3cd51ab41b385f70e94f6fc",
+      "role": "Original post-hoc metadata consolidation and Kayit-24 atom-order evaluation adapter producing eval_96_all_8_arms_kayit24.json."
+    }
+  ]
+}

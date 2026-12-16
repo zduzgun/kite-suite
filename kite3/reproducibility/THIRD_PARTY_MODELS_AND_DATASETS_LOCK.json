@@ -1,0 +1,494 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "KITE3_BFHC01_THIRD_PARTY_MODELS_AND_DATASETS_LOCK",
+  "generated_at_utc": "2026-11-15T22:10:27.795299+00:00",
+  "redistribution_policy": "First-party KITE3 source code, linear/physics scoring JSON weights, and compiled engine binaries are distributed under Apache-2.0. Third-party executables (GNINA, AutoDock Vina, QuickVina 2, Boltz-2, UCSF ChimeraX), pretrained neural network checkpoints (boltz2_conf.ckpt, boltz2_aff.ckpt), and restricted third-party benchmark coordinate archives (CASF-2016 / PDBbind) are NEVER redistributed inside the software repository or Zenodo archives.",
+  "first_party_bundled_artifacts": {
+    "kite3_weights": [
+      {
+        "relpath": "weights/src/calibrated_weights.json",
+        "role": "Track-1 calibrated linear/physics scoring weights",
+        "size_bytes": 2608,
+        "sha256": "5c4df40f36528ada67d18efbd5a5d89c12bb1fdf5842f260ef96d2a136a7666c",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      },
+      {
+        "relpath": "weights/src/track2/calibrated_weights.json",
+        "role": "Track-2 calibrated linear/physics scoring weights",
+        "size_bytes": 2783,
+        "sha256": "ebc7e71a317bbc7359c4a562d6576fc21e8a9389101ddea420e97b5e2e92b69b",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      }
+    ],
+    "kite3_binaries": [
+      {
+        "relpath": "bin/windows-x86_64/kite3_c1.exe",
+        "role": "Frozen KITE3 C1 Windows x86_64 PE32+ executable",
+        "size_bytes": 3382784,
+        "sha256": "f18b63cbc71895ede5c3e7f93dbbb308460f12de7b9114a8f29f0d0f0e14811e",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      },
+      {
+        "relpath": "bin/windows-x86_64/kite3_arm_a.exe",
+        "role": "Frozen KITE3 Arm A Windows x86_64 PE32+ executable",
+        "size_bytes": 3422208,
+        "sha256": "b7707554b80047e771da255f915a7e539ad5ee557ebb597361d06e9e6c2d4c7f",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      },
+      {
+        "relpath": "bin/linux-x86_64/kite3_c1",
+        "role": "Frozen KITE3 C1 Linux x86_64 ELF64 executable (GLIBC_2.34+)",
+        "size_bytes": 3467288,
+        "sha256": "69c4f484bf52b961a0209d80feb7cd8c0bf90b5bb569e7c3eadeb7912b6e47eb",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      },
+      {
+        "relpath": "bin/linux-x86_64/kite3_arm_a",
+        "role": "Frozen KITE3 Arm A Linux x86_64 ELF64 executable (GLIBC_2.34+)",
+        "size_bytes": 3506480,
+        "sha256": "316aa8ee3c7ab8ee9d5b6c51e5fc9b90e481d8e6724a1c7836d91dc6af330694",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      },
+      {
+        "relpath": "bin/linux-x86_64/bfhc01_rust_nms_helper",
+        "role": "Frozen Stage-2 B1/B2/B3 symmetry-aware NMS helper Linux x86_64 ELF64 executable (GLIBC_2.34+)",
+        "size_bytes": 1412592,
+        "sha256": "5967b12f549e9c41b126a737937cf1b37cff95fa38303d706712ecfe507b9a16",
+        "license": "Apache-2.0",
+        "offline_completeness_classification": "fully_offline_with_zenodo_bundle"
+      }
+    ],
+    "rust_dependency_locks": [
+      {
+        "relpath": "engines/c1_windows_port/Cargo.lock",
+        "size_bytes": 4049,
+        "sha256": "4ebb7b889fb4ab281011e7e258f671eb38dc8b2e060672236b483a990bd69ee1",
+        "rustc_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+      },
+      {
+        "relpath": "engines/arm_a_windows_port/Cargo.lock",
+        "size_bytes": 4049,
+        "sha256": "4ebb7b889fb4ab281011e7e258f671eb38dc8b2e060672236b483a990bd69ee1",
+        "rustc_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+      },
+      {
+        "relpath": "engines/bfhc01_rust_nms_helper/Cargo.lock",
+        "size_bytes": 4177,
+        "sha256": "3aecf7d84b18d32c376d6580346b99c62f4b86a9ffcb61deae5490b34c339c70",
+        "rustc_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+      }
+    ],
+    "v9_manuscript_source_and_compiled_deliverables": [
+      {
+        "filename": "KITE3_BFHC01_V9_LaTeX_ve_R_Kaynak.zip",
+        "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/KITE3_BFHC01_V9_LaTeX_ve_R_Kaynak.zip",
+        "size_bytes": 38173275,
+        "sha256": "9cc192ea5b844b936550f89439ea8e3e798975a88e16e7c1e8e00766d55ec1e7",
+        "member_count": 186,
+        "role": "Complete 186-member V9 LaTeX (.tex/.bib/images/*.pdf) and R_V9 manuscript source package (distinct from the 138-member v9-manuscript-analysis-and-figure-sources.zip analysis/figure subset); compiles via `cd V9_LaTeX && tectonic -X compile main.tex`."
+      },
+      {
+        "filename": "KITE3_BFHC01_Turkce_Makale_V9.pdf",
+        "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/KITE3_BFHC01_Turkce_Makale_V9.pdf",
+        "size_bytes": 3655491,
+        "sha256": "1f577788539799f7a10f0d59024c13ead13c8aa631e7f03a040bb6b57f635082",
+        "role": "Accepted compiled V9 Turkish manuscript PDF deliverable."
+      },
+      {
+        "filename": "KITE3_BFHC01_Turkce_Makale_V9.docx",
+        "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/KITE3_BFHC01_Turkce_Makale_V9.docx",
+        "size_bytes": 3580180,
+        "sha256": "cccba0325a67543ed84b5eb58526fd681633f5b76ac77cf2740cb2a6cdba4ab7",
+        "role": "Accepted V9 Turkish manuscript DOCX deliverable."
+      }
+    ]
+  },
+  "third_party_models_and_engines": {
+    "gnina": {
+      "name": "GNINA",
+      "version": "1.3.3 (master:6fe1ce2+, Oct 22 2025)",
+      "artifact_filename": "gnina.cuda12.8.static",
+      "size_bytes": 2056131000,
+      "sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+      "license": "Apache-2.0 / GPL-2.0 (dual)",
+      "official_url": "https://github.com/gnina/gnina/releases/tag/v1.3.3",
+      "redistributed_in_release": false,
+      "cnn_ensemble_specification": "Uses GNINA v1.3.3 built-in default_ensemble compiled directly into the static executable; invoked in Stage-2 rescoring via `gnina --receptor <receptor.pdb> --ligand <pool_poses.sdf> --score_only --cpu 1 --seed <SEED>` with zero coordinate modification or gradient refinement. No external .caffemodel or .pt weight file is required.",
+      "platform_and_gpu_requirements": "Linux x86_64 (native or Windows 11 WSL2 Ubuntu-24.04), NVIDIA CUDA 12.8 compatible GPU (measured on NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB VRAM).",
+      "offline_completeness_classification": {
+        "path1_archived_data_to_tables_figures_and_rmsd_eval": "fully_offline_with_zenodo_bundle",
+        "path2_fresh_stage2_cnn_rescoring_or_standalone_gnina": "requires_pinned_external_download"
+      }
+    },
+    "autodock_vina": {
+      "name": "AutoDock Vina",
+      "version": "1.2.7",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/ccsb-scripps/AutoDock-Vina/releases/tag/v1.2.7",
+      "redistributed_in_release": false,
+      "verified_binaries": [
+        {
+          "artifact_filename": "vina_1.2.7_win.exe",
+          "platform": "Windows x86_64 PE",
+          "role": "R06 96-task controlled workstation speed benchmark (CPU_WIN_AUTODOCK_VINA_1_2_7_8X1)",
+          "size_bytes": 1233920,
+          "sha256": "e0c4b2715e0c1a74f6e92d0f3be0328ac97542eafbc111e6b1efad897a73cce5"
+        },
+        {
+          "artifact_filename": "vina_1.2.7_linux_x86_64",
+          "platform": "Linux x86_64 ELF",
+          "role": "External-60 comparator baseline and R06 96-task WSL2 speed benchmark (CPU_4_AUTODOCK_VINA_1_2_7_8X1)",
+          "size_bytes": 4056088,
+          "sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644"
+        },
+        {
+          "artifact_filename": "kite-judge:2.0.0 container /opt/kite/blobs/vina",
+          "platform": "Linux x86_64 (TRUBA HPC container)",
+          "role": "F_Bench 3-seed (4,188-task) AutoDock Vina 1.2.7 baseline (`AutoDock Vina v1.2.7` header verified across 4,187 raw vina.log files)",
+          "size_bytes": null,
+          "sha256": null,
+          "note": "Standalone container binary digest not separately archived on local disk; all 4,187 raw vina.log and poses.pdbqt outputs are bundled in MANUSCRIPT_REPRODUCIBILITY."
+        }
+      ],
+      "offline_completeness_classification": {
+        "path1_archived_data_to_tables_figures_and_rmsd_eval": "fully_offline_with_zenodo_bundle",
+        "path2_fresh_vina_docking": "requires_pinned_external_download"
+      }
+    },
+    "quickvina2": {
+      "name": "QuickVina 2",
+      "version": "2.1",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/QVina/qvina",
+      "redistributed_in_release": false,
+      "verified_binaries": [
+        {
+          "artifact_filename": "qvina2.1",
+          "platform": "Linux x86_64 ELF",
+          "role": "External-60 QuickVina 2 comparator baseline",
+          "size_bytes": 4277120,
+          "sha256": "bc1f908869181d17b48c9a9b4c2a28cce5264ccf3053e15bce32bb5baf83b43d"
+        }
+      ],
+      "offline_completeness_classification": {
+        "path1_archived_data_to_tables_figures_and_rmsd_eval": "fully_offline_with_zenodo_bundle",
+        "path2_fresh_qvina2_docking": "requires_pinned_external_download"
+      }
+    },
+    "boltz2": {
+      "name": "Boltz-2",
+      "version": "2.2.1",
+      "runtime_stack": "CPython 3.12.13, PyTorch 2.8.0+cu128, boltz==2.2.1",
+      "license": "MIT",
+      "official_url": "https://github.com/jwohlwend/boltz",
+      "redistributed_in_release": false,
+      "pretrained_checkpoints_cold_verified": [
+        {
+          "filename": "boltz2_conf.ckpt",
+          "role": "Boltz-2 structure / cofolding diffusion model checkpoint",
+          "size_bytes": 2286561469,
+          "sha256": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1",
+          "redistributed_in_release": false
+        },
+        {
+          "filename": "boltz2_aff.ckpt",
+          "role": "Boltz-2 affinity model checkpoint",
+          "size_bytes": 2062139170,
+          "sha256": "dcc5cd3722b1c9eaa34267e4ae32f55cbbf1963f4c19319381ccfa30fdd2ca9e",
+          "redistributed_in_release": false
+        }
+      ],
+      "bundled_input_and_msa_provenance_artifacts": {
+        "boltz_colab_package_tar_gz": {
+          "filename": "boltz_colab_package.tar.gz",
+          "size_bytes": 1057582,
+          "sha256": "9ce684d4a2f04dcfcb9b77b3be9e9321773425bdd060ccaf37b5182621d02763",
+          "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/boltz_colab_package.tar.gz",
+          "verification_status": "supplied_and_hash_verified",
+          "contents": "cases/*.yaml, sequences_unique.fasta (1,251 unique sequences), chain_sequences.json, tasks.json, protocol.json, fetch_msas_wsl.sh, boltz_runtime.py, Boltz_Colab.ipynb, MANIFEST_SHA256.json"
+        },
+        "historical_msa_archive_pin": {
+          "filename": "kite_benchf_msas.tar.gz",
+          "size_bytes": 1635360166,
+          "sha256": "fcbe8e37a0c8b0cff78d6b86a92f68cc57a50a23cd8083e7916f41900afda523",
+          "msa_manifest_sha256": "3454f65fed14abe3c381c96f8e357f557ced58a6faaea277edc4a51d19d1f5a2",
+          "member_count": 2503,
+          "unique_sequences": 1251,
+          "stored_in_manuscript_reproducibility_bundle": true,
+          "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/kite_benchf_msas.tar.gz",
+          "verification_status": "supplied_and_hash_verified",
+          "provenance_bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/boltz2-v1.0.0-bfhc01-msa-provenance-and-k24-aligned-poses.tar.gz (msa_provenance/{receipt.json,members.txt,kite_benchf_msas.tar.gz.sha256})",
+          "status_note": "Original frozen MSA archive supplied and SHA-256 verified in MANUSCRIPT_REPRODUCIBILITY/kite_benchf_msas.tar.gz (1,635,360,166 B, SHA-256 fcbe8e37a0c8b0cff78d6b86a92f68cc57a50a23cd8083e7916f41900afda523, 2,503 members across 1,251 unique sequences, MSA_MANIFEST_SHA256.json 3454f65fed14abe3c381c96f8e357f557ced58a6faaea277edc4a51d19d1f5a2). Full Boltz-2 fresh GPU inference was not re-executed during release packaging."
+        }
+      },
+      "offline_completeness_classification": {
+        "path1_archived_predictions_to_k24_rmsd_p4_posebusters_and_tables_figures": "fully_offline_with_zenodo_bundle",
+        "path2a_fresh_boltz2_inference_from_bundled_original_msas": "requires_pinned_external_download",
+        "path2b_fresh_boltz2_inference_via_live_colabfold_mmseqs2_server": "requires_pinned_external_download_and_live_msa_server"
+      }
+    }
+  },
+  "evaluation_and_plotting_toolchains": {
+    "python_windows_analysis": {
+      "historical_claimed_in_capsule_text": "Python 3.13.5 (numpy 2.3.1, scipy 1.16.0, pandas 2.3.1, matplotlib 3.10.3)",
+      "actual_probed_and_replay_verified": "Python 3.13.5 (numpy 2.3.1, scipy 1.16.0, pandas 2.3.1, matplotlib 3.10.3)",
+      "python_version": "3.13.5",
+      "packages": {
+        "numpy": "2.3.1",
+        "scipy": "1.16.0",
+        "pandas": "2.3.1",
+        "matplotlib": "3.10.3"
+      },
+      "license": "BSD-3-Clause / PSF"
+    },
+    "python_wsl2_chemoinformatics": {
+      "historical_claimed_in_capsule_text": "Ubuntu 24.04 LTS (WSL2), Python 3.12.3, rdkit 2025.09.4, posebusters 0.6.5, meeko 0.8.0",
+      "actual_probed_and_replay_verified": "Ubuntu 24.04 LTS (Linux 6.6.87.2-microsoft-standard-WSL2), Python 3.12.3, rdkit 2025.09.4, posebusters 0.6.5, meeko 0.8.0",
+      "python_version": "3.12.3",
+      "packages": {
+        "rdkit": "2025.09.4",
+        "posebusters": "0.6.5",
+        "meeko": "0.8.0"
+      },
+      "license": "BSD-3-Clause / Apache-2.0"
+    },
+    "r_statistical_environment": {
+      "historical_claimed_in_capsule_text": "R 4.5.2 (2025-10-31 ucrt, x86_64-w64-mingw32) with unversioned package list [data.table, jsonlite, grid, grDevices, stats, graphics]",
+      "actual_probed_and_replay_verified": "R version 4.6.2 (2026-10-29 ucrt) with data.table 1.18.6.1, jsonlite 2.0.0, grid, grDevices, stats, graphics",
+      "r_version": "R 4.6.2 (2026-10-29 ucrt, x86_64-w64-mingw32)",
+      "packages": {
+        "data.table": "1.18.6.1",
+        "jsonlite": "2.0.0",
+        "grid": "4.6.2 (base)",
+        "grDevices": "4.6.2 (base)",
+        "stats": "4.6.2 (base)",
+        "graphics": "4.6.2 (base)"
+      },
+      "reconciliation_note": "Capsule ENVIRONMENT_AND_TOOL_VERSIONS.json contained a clerical text string 'R 4.5.2 (2025-10-31 ucrt)', whereas the actual R runtime used in V6/V9 standalone out-of-tree verification and verified live during release replay is R 4.6.2 (2026-10-29 ucrt) with data.table 1.18.6.1 and jsonlite 2.0.0.",
+      "third_party_plotting_helper": {
+        "name": "figures4papers",
+        "license": "CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International)",
+        "license_file_in_archive": "v9-manuscript-analysis-and-figure-sources.zip::third_party/LICENSE.figures4papers.txt",
+        "note": "Applies only to the optional third-party R figure styling helper in the manuscript source archive; KITE3 software is Apache-2.0."
+      }
+    },
+    "rust_compiler_and_toolchain": {
+      "historical_claimed_in_capsule_text": "rustc 1.99.1 (58cf8f9c3 2026-10-13), cargo 1.99.1 (f50f82742 2026-09-29), LLVM 23.1.1, ziglang 0.15.2 (earlier V6 ENVIRONMENT_LOCK.json contained a clerical text string citing rustc 1.93.0 / msvc)",
+      "actual_probed_and_replay_verified": "rustc 1.99.1 (58cf8f9c3 2026-10-13), cargo 1.99.1 (f50f82742 2026-09-29), LLVM 23.1.1, target x86_64-pc-windows-gnu via ziglang 0.15.2 and x86_64-unknown-linux-gnu (verified in BUILD_PROVENANCE.json and PE/ELF binary headers)"
+    },
+    "gnina_runtime": {
+      "historical_claimed_in_capsule_text": "GNINA 1.3.3 (master:6fe1ce2+, built Oct 22 2025), SHA-256 3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+      "actual_probed_and_replay_verified": "gnina.cuda12.8.static v1.3.3 (master:6fe1ce2+, built Oct 22 2025), 2,056,131,000 B, SHA-256 3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172"
+    },
+    "boltz2_runtime_and_assets": {
+      "historical_claimed_in_capsule_text": "Boltz-2 2.2.1 (historical inference on TUBITAK ULAKBIM TRUBA ARF-ACC NVIDIA H100 80 GB VRAM)",
+      "actual_probed_and_replay_verified": "Boltz-2 v2.2.1 cold-verified checkpoints boltz2_conf.ckpt (2,286,561,469 B, SHA-256 090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1) and boltz2_aff.ckpt (2,062,139,170 B, SHA-256 dcc5cd3722b1c9eaa34267e4ae32f55cbbf1963f4c19319381ccfa30fdd2ca9e), input package boltz_colab_package.tar.gz (1,057,582 B, SHA-256 9ce684d4a2f04dcfcb9b77b3be9e9321773425bdd060ccaf37b5182621d02763), and original frozen MSA archive kite_benchf_msas.tar.gz (1,635,360,166 B, SHA-256 fcbe8e37a0c8b0cff78d6b86a92f68cc57a50a23cd8083e7916f41900afda523, 2,503 members); full GPU inference not re-executed during release packaging."
+    },
+    "ucsf_chimerax": {
+      "name": "UCSF ChimeraX",
+      "role": "Used only for Path 2b interactive/headless re-rendering of 3D session files (`9VMC_*_overlay.cxs`) in Figure 6; Path 1 composite Figure 6 regeneration uses the 6 archived `*_overlay.png` renders with Python and requires no ChimeraX installation.",
+      "redistributed_in_release": false,
+      "offline_completeness_classification": {
+        "path1_composite_figure6_from_archived_overlay_pngs": "fully_offline_with_zenodo_bundle",
+        "path2b_rerender_3d_cxs_sessions": "requires_pinned_external_download"
+      }
+    }
+  },
+  "datasets_and_cohorts": {
+    "f_bench": {
+      "title": "F_Bench Time-Split Protein-Ligand Docking Benchmark",
+      "counts": {
+        "full_panel_complexes": 1512,
+        "primary_1478_complexes": 1478,
+        "runnable_prepared_complexes": 1396,
+        "non_runnable_prep_gated_complexes": 116,
+        "seeds": [
+          20261201,
+          20261202,
+          20261203
+        ],
+        "runnable_3seed_tasks": 4188
+      },
+      "frozen_f0_selection_thresholds": {
+        "release_from": "2023-06-01",
+        "release_to": "2026-09-30",
+        "method": "X-RAY DIFFRACTION",
+        "resolution_max": 2.5,
+        "r_free_max": 0.3,
+        "rscc_min": 0.9,
+        "completeness": 1.0,
+        "formula_weight_min": 200,
+        "formula_weight_max": 800,
+        "heavy_max": 85,
+        "plinder_min_heavy": 5,
+        "plinder_min_c": 2,
+        "plinder_max_charge": 6,
+        "plinder_max_linker": 12,
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S",
+          "P",
+          "F",
+          "Cl",
+          "Br",
+          "I"
+        ],
+        "distance": 4.0,
+        "cluster_cap": 3,
+        "sequence_identity": 0.3,
+        "coverage": 0.5,
+        "cov_mode": 0,
+        "ligand_tanimoto": 0.7,
+        "fingerprint_bits": 2048,
+        "fingerprint_radius": 2,
+        "total_min": 1000,
+        "new_target_min": 200,
+        "plinder_badlist_commit": "a59a88668bdede857fc51ef5d3606eb0b0f25504"
+      },
+      "upstream_source": "Public RCSB PDB entries within frozen F0 release window 2023-06-01 to 2026-09-30 (CC0 1.0 Public Domain upstream)",
+      "dataset_license": "CC-BY-4.0",
+      "offline_completeness_classification": {
+        "path1_archived_poses_scores_and_tables_to_manuscript": "fully_offline_with_zenodo_bundle",
+        "path2_kite3_native_docking_from_prepared_1396_inputs": "fully_offline_with_zenodo_bundle",
+        "path2_kite3_plus_gnina_cnn_rescoring": "requires_pinned_external_download",
+        "path2_boltz2_from_bundled_original_msas": "requires_pinned_external_download",
+        "path2_upstream_raw_rcsb_curation_and_prep": "fully_offline_with_zenodo_bundle"
+      },
+      "bundled_upstream_raw_rcsb_snapshot": {
+        "archive_filename": "fbench-v1.0.0-bfhc01-upstream-rcsb-raw-downloads.tar.gz",
+        "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/fbench-v1.0.0-bfhc01-upstream-rcsb-raw-downloads.tar.gz",
+        "size_bytes": 3793776930,
+        "sha256": "8131fc5c82a0847e0dfb7c54847cd5a1e68ea8645447db91064bf6dfc8cc444c",
+        "total_packaged_files": 15913,
+        "bench_f_raw_cif_gz_files": 15520,
+        "bench_f_raw_cif_gz_bytes": 3868866722,
+        "bench_f_curation_manifests_files": 6,
+        "bench_f_curation_manifests_bytes": 12435477,
+        "files_jsonl_sha256_cross_check_mismatches": 0,
+        "upstream_license": "CC0-1.0 (RCSB PDB / wwPDB public domain coordinates and biological assembly mmCIF files)",
+        "bench_f_historical_upstream_selector_rows": 1515,
+        "frozen_bfhc01_panel_complexes": 1512,
+        "note": "Stages all 15,520 raw .cif.gz files (<PDB>.cif.gz and <PDB>-assembly1.cif.gz) and all 6 curation JSONL/TXT files from KITE/data/bench_f/ (where manifest.jsonl, selected.jsonl, and selected_ids.txt contain 1,515 historical upstream selector rows/IDs prior to the frozen BFHC-01 1,512-complex panel in BFHC01_FROZEN_PANEL_MANIFEST_PORTABLE.json) so Path 2 curation/prep can run 100% offline without live RCSB API drift."
+      }
+    },
+    "external_60": {
+      "title": "External-60 Disjoint Validation Benchmark (30 R9_BLIND30 + 30 R12_EXTERNAL_MEDIUM30)",
+      "counts": {
+        "complexes": 60,
+        "seeds": [
+          42,
+          142,
+          242
+        ],
+        "unique_complex_seed_tasks": 180,
+        "kite3_2x2_method_task_evaluation_slots": 720,
+        "kite3_stage1_native_executions": 360,
+        "kite3_stage2_cnn_score_only_rescores": 360,
+        "historical_baseline_column_groups": [
+          "VINA",
+          "QVINA2",
+          "KITE3_R8B"
+        ],
+        "historical_baseline_method_task_cells": 540,
+        "wide_per_task_table_total_method_column_groups": 7,
+        "wide_per_task_table_total_method_task_cells": 1260
+      },
+      "upstream_source": "Public RCSB PDB entries (0/60 overlap with seen-DEV 271 and F_Bench 1,512)",
+      "dataset_license": "CC-BY-4.0",
+      "offline_completeness_classification": {
+        "path1_archived_poses_scores_and_tables_to_manuscript": "fully_offline_with_zenodo_bundle",
+        "path2_kite3_native_docking_from_prepared_60_inputs": "fully_offline_with_zenodo_bundle",
+        "path2_kite3_plus_gnina_cnn_rescoring": "requires_pinned_external_download",
+        "path2_upstream_raw_rcsb_and_ccd_prep": "fully_offline_with_zenodo_bundle"
+      },
+      "bundled_upstream_raw_rcsb_and_ccd_snapshot": {
+        "archive_filename": "fbench-v1.0.0-bfhc01-upstream-rcsb-raw-downloads.tar.gz",
+        "bundled_in": "zenodo_uploads/MANUSCRIPT_REPRODUCIBILITY/fbench-v1.0.0-bfhc01-upstream-rcsb-raw-downloads.tar.gz",
+        "size_bytes": 3793776930,
+        "sha256": "8131fc5c82a0847e0dfb7c54847cd5a1e68ea8645447db91064bf6dfc8cc444c",
+        "ccd_cache_files": 141,
+        "ccd_cache_bytes": 1085241,
+        "r12_medium30_raw_rcsb_files": 132,
+        "r12_medium30_raw_rcsb_bytes": 40976213,
+        "r12_medium30_ledgers_files": 5,
+        "r9_blind30_raw_rcsb_files": 109,
+        "r9_blind30_raw_rcsb_bytes": 17853786,
+        "ledger_sha256_cross_check_mismatches": 0,
+        "upstream_license": "CC0-1.0 (RCSB PDB / wwPDB Chemical Component Dictionary public domain entries)"
+      }
+    },
+    "casf2016_dev271": {
+      "title": "CASF-2016 / PDBbind seen-DEV Calibration & Ablation Cohort (DEV-271 / C22)",
+      "counts": {
+        "n_complexes": 271,
+        "seeds": [
+          2026,
+          2027,
+          2028
+        ],
+        "n_blocks": 813,
+        "n_connected_components": 4,
+        "n_folds": 4,
+        "fold_validation_block_counts": [
+          768,
+          15,
+          15,
+          15
+        ]
+      },
+      "upstream_source": "CASF-2016 / PDBbind core set (http://www.pdbbind-plus.org.cn/casf)",
+      "redistribution_restriction": "Restricted third-party dataset license: CASF-2016 / PDBbind receptor PDB and ligand SDF/MOL2 coordinate files cannot be redistributed. Only per-job SHA-256 input pins (`NORMALIZED_C1_EXPORT_INPUTS_813.json`), 4-fold group manifests (`FOLD_MANIFEST.json` / `c22_fold_manifest.json`), and derived numerical OOF/ablation tables are bundled.",
+      "offline_completeness_classification": {
+        "path1_oof_calibration_and_ablation_tables": "fully_offline_with_zenodo_bundle",
+        "path2_redocking_on_casf2016_coordinates": "requires_licensed_dataset_registration"
+      }
+    },
+    "r06_speed_96": {
+      "title": "R06 Controlled Workstation Speed Benchmark (96 Stratified F_Bench Complexes)",
+      "counts": {
+        "complexes": 96,
+        "complexes_per_stratum": 32,
+        "strata": [
+          "similar",
+          "intermediate",
+          "new_target"
+        ],
+        "seeds": [
+          20261201
+        ],
+        "tasks": 96
+      },
+      "upstream_source": "Stratified 96-complex subset of F_Bench primary_1478 evaluated at single fixed seed 20261201",
+      "dataset_license": "CC-BY-4.0",
+      "offline_completeness_classification": {
+        "path1_archived_telemetry_and_tables_to_manuscript": "fully_offline_with_zenodo_bundle",
+        "path2_kite3_native_speed_benchmark": "fully_offline_with_zenodo_bundle",
+        "path2_comparator_and_hybrid_cnn_speed_benchmark": "requires_pinned_external_download"
+      }
+    },
+    "cli_smoke_fixture_1a30": {
+      "title": "Technical 1A30 Release CLI Smoke Fixture (presets/*.json & fixtures/1a30/)",
+      "counts": {
+        "complexes": 1,
+        "pdb_id": "1A30",
+        "seeds": [
+          20261201
+        ]
+      },
+      "role": "Bundled single-complex technical smoke-test fixture for portable CLI verification across c1, a, c1_cnn, and a_cnn presets (separate release CLI smoke default seed 20261201).",
+      "offline_completeness_classification": {
+        "stage1_native_smoke": "fully_offline_with_zenodo_bundle",
+        "stage2_cnn_smoke": "requires_pinned_external_download"
+      }
+    }
+  }
+}

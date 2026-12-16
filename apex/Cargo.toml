@@ -1,0 +1,40 @@
+[package]
+name = "kite3-product"
+version = "1.0.0-alpha.4"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+[[bin]]
+name = "kite3"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = { version = "1.0", optional = true }
+apex_ga = { path = "vendor/apex_ga", features = ["mmff94", "parallel"], optional = true }
+apex_vina = { path = "vendor/apex_vina", optional = true }
+gnina_cpu = { path = "vendor/gnina_cpu", optional = true }
+kite3_search = { package = "kite3", path = "vendor/kite3_search" }
+kite3_pdb_typing = { package = "carbon_pdb_typing", path = "vendor/kite3_pdb_typing", optional = true }
+kite3_sdf_typing = { path = "vendor/kite3_sdf_typing", optional = true }
+kite3-voxel = { path = "vendor/kite3_voxel", optional = true }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = { version = "=0.10.9", optional = true }
+tract-onnx = { version = "=0.23.10", optional = true }
+
+rayon = { version = "1.10", optional = true }
+ort = { version = "=2.0.0-rc.10", default-features = false, features = ["std", "load-dynamic", "cuda"], optional = true }
+libloading = { version = "=0.8.9", optional = true }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "=0.2.191"
+
+[features]
+benchmark-controls = ["embedded-cnn"]
+embedded-cnn = ["dep:anyhow", "dep:apex_ga", "dep:apex_vina", "dep:gnina_cpu", "dep:kite3-voxel", "dep:kite3_pdb_typing", "dep:kite3_sdf_typing", "dep:tract-onnx", "dep:rayon", "dep:sha2"]
+cuda-cnn = ["embedded-cnn", "dep:ort", "dep:libloading"]
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

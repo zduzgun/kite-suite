@@ -1,0 +1,21 @@
+{
+  "name": "kite-studio",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@kite-studio/shell-tauri run dev",
+    "build": "npm --workspace=@kite-studio/shell-tauri run build",
+    "build:desktop": "npm --workspace=@kite-studio/shell-tauri run tauri -- build",
+    "test": "node scripts/run_js_tests.mjs",
+    "test:proto": "node packages/bridge/test/proto.test.mjs",
+    "audit:licenses": "node scripts/audit_licenses.mjs",
+    "fetch:vina": "node scripts/fetch_vina.mjs",
+    "tauri": "npm --workspace=@kite-studio/shell-tauri run tauri --"
+  }
+}

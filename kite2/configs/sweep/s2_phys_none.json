@@ -1,0 +1,17 @@
+{
+    "rank_by":  "confidence_score",
+    "max_parallel_samples":  5,
+    "sampling_steps":  100,
+    "recycling_steps":  1,
+    "step_scale":  1.5,
+    "refine":  "none",
+    "pocket_condition":  false,
+    "diffusion_samples":  5,
+    "crop_max_atoms":  2048,
+    "guidance":  "physical",
+    "crop_max_tokens":  256,
+    "crop_max_tokens_protein":  200,
+    "mode":  "inpaint",
+    "use_kernels":  false,
+    "crop_neighborhood":  10
+}

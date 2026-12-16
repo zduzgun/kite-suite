@@ -1,0 +1,24 @@
+[package]
+name = "kite_core"
+version = "0.1.0"
+edition = "2021"
+description = "KITE motor A koşu çekirdeği (Plan 8, DESIGN_E 3): ızgara skoru, poz kurma, GA, Nelder-Mead cilası"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+name = "kite_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "=0.29.0", features = ["extension-module"] }
+numpy = "=0.29.0"
+rand_core = "0.9"
+rand_pcg = "0.9"
+rayon = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "unwind"

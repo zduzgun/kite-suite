@@ -1,0 +1,11 @@
+[package]
+name = "kite-md"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+kite-proto = { path = "../kite-proto" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"

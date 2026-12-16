@@ -1,0 +1,17 @@
+# kite-judge 2.0.0 Apptainer tanımı (TRUBA). Aynı klasörde `docker save` arşivi kite-judge-2.0.0.tar gerekir:
+#   apptainer build kite-judge-2.0.0.sif kite-judge.def
+# Arşiv PoseBusters ya da PDBbind kaynaklı yapı içermez. reproduce-test ve `train --steps data` TRUBA'da koşmaz (proje kuralı).
+Bootstrap: docker-archive
+From: kite-judge-2.0.0.tar
+
+%environment
+    export KITE_JUDGE_RUNTIME=/opt/kite/runtime.json
+    export PYTHONPATH=/opt/kite/repo/package
+
+%runscript
+    exec /opt/kite/bin/kite-judge "$@"
+
+%labels
+    org.opencontainers.image.title kite-judge
+    org.opencontainers.image.version 2.0.0
+    org.opencontainers.image.licenses Apache-2.0

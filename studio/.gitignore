@@ -1,0 +1,15 @@
+/target
+apps/shell-tauri/src-tauri/target/
+node_modules/
+dist/
+dist-local/
+verification/
+.cargo/config.toml
+apps/shell-tauri/src-tauri/.cargo/config.toml
+*.log
+*.exe
+md_sample/
+apps/shell-tauri/src-tauri/resources/bin/vina
+apps/shell-tauri/src-tauri/resources/bin/vina.exe
+__pycache__/
+*.py[cod]

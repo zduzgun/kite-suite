@@ -1,0 +1,19 @@
+{
+  "name": "@kite-studio/studio-pathtracer",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./geometry": "./src/molGeometry.js",
+    "./engine": "./src/studioEngine.js"
+  },
+  "dependencies": {
+    "oidn-webgpu": "^0.6.2",
+    "three": "^0.187.0",
+    "three-gpu-pathtracer": "^0.0.30",
+    "three-mesh-bvh": "^0.10.0"
+  }
+}

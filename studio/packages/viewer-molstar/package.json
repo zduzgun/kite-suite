@@ -1,0 +1,19 @@
+{
+  "name": "@kite-studio/viewer-molstar",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./viewer": "./src/molstarViewer.js"
+  },
+  "scripts": {
+    "test": "node test/viewer.test.mjs"
+  },
+  "dependencies": {
+    "@kite-studio/scene": "*",
+    "molstar": "^5.13.1"
+  }
+}

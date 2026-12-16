@@ -1,0 +1,25 @@
+{
+  "name": "@kite-studio/shell-tauri",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite --port 5180",
+    "build": "vite build",
+    "preview": "vite preview --port 5180",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@kite-studio/bridge": "*",
+    "@kite-studio/scene": "*",
+    "@kite-studio/studio-pathtracer": "*",
+    "@kite-studio/ui": "*",
+    "@kite-studio/viewer-molstar": "*",
+    "@tauri-apps/api": "^2.10.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.1",
+    "vite": "^8.4.1"
+  }
+}

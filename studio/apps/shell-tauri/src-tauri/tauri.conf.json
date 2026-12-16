@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "KITE Studio",
+  "version": "0.2.1",
+  "identifier": "io.kitestudio.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5180",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "KITE Studio — Scientific Molecular Workbench",
+        "width": 1440,
+        "height": 960,
+        "minWidth": 1024,
+        "minHeight": 700,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "fileAssociations": [
+      {
+        "ext": ["kiteproj"],
+        "name": "KITE Studio Project",
+        "description": "KITE Studio Reproducible Molecular Project",
+        "mimeType": "application/vnd.kite-studio.project+zip",
+        "role": "Editor"
+      },
+      {
+        "ext": ["cif", "mmcif", "pdb", "ent"],
+        "name": "Biomolecular 3D Structure",
+        "description": "Biomolecular Structure (mmCIF / PDB)",
+        "mimeType": "chemical/x-mmcif",
+        "role": "Viewer"
+      },
+      {
+        "ext": ["sdf", "mol2"],
+        "name": "Chemical Ligand Structure",
+        "description": "3D Chemical Ligand Library (SDF / MOL2)",
+        "mimeType": "chemical/x-mdl-sdfile",
+        "role": "Viewer"
+      }
+    ],
+    "resources": {
+      "resources/bin/*": "resources/bin",
+      "../../../crates/kite-studio-core/scripts/kite_blender_bridge.py": "resources/scripts/kite_blender_bridge.py",
+      "../../../fixtures/2HYY.pdb": "fixtures/2HYY.pdb",
+      "../../../fixtures/3HTB.pdb": "fixtures/3HTB.pdb",
+      "../../../fixtures/4DFR.pdb": "fixtures/4DFR.pdb",
+      "../../../fixtures/samples/*": "fixtures/samples"
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}

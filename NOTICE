@@ -1,0 +1,9 @@
+KITE Suite
+Copyright 2026 Zekeriya Düzgün and KITE contributors
+
+Original KITE code is available under the Apache License, Version 2.0.
+Component notices and licenses in each directory apply. Preserve them
+when redistributing the relevant components. Third-party software, model
+weights, external data and marks retain their respective terms.
+See apex/RELINKING.md for LGPL components and studio/THIRD_PARTY_NOTICES.md
+for the desktop and web dependency notices.

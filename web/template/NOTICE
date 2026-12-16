@@ -1,0 +1,4 @@
+KITE-WEB-PRIVATE (KITE Promotional & Web Studio Static Site)
+Copyright 2026 Zekeriya Düzgün
+
+First-party site generator scripts (`build.mjs`, `content.mjs`, `sync-studio.mjs`, `web-brand.mjs`) are licensed under Apache-2.0 (`LICENSE`). Bundled KITE Studio Web assets (`dist/studio/`) inherit KITE Studio's Apache-2.0 and THIRD_PARTY_NOTICES.md terms (Mol*, Three.js, Intel OIDN). Visual brand identity, domain names, and `KITE`, `KITE Studio`, `KITE Apex`, `KITE Affinity`, and `AssayHub` marks are governed separately by `TRADEMARK_POLICY.md`.

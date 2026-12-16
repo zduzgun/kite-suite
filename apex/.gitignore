@@ -1,0 +1,9 @@
+/target/
+/models/
+/input-models/
+/Params.cpp
+mmff94-rdkit-*.json
+*.onnx
+*.pt
+*.pth
+*.safetensors

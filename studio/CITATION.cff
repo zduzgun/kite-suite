@@ -1,0 +1,112 @@
+cff-version: 1.2.0
+title: "KITE Studio: Open-Source Molecular Docking, Boltz-2 GPU Affinity, 2D/3D Structural Analysis, MD Trajectory, and WebGPU/Cycles Rendering Workbench"
+message: "If you use KITE Studio in academic work, please cite this software and the upstream scientific engines used in your workflow."
+type: software
+version: "0.2.1"
+date-released: "2026-12-16"
+license: Apache-2.0
+repository-code: "https://github.com/zduzgun/kite-suite"
+url: "https://github.com/zduzgun/kite-suite"
+authors:
+  - family-names: "Düzgün"
+    given-names: "Zekeriya"
+    affiliation: "Giresun University"
+keywords:
+  - molecular-docking
+  - structural-biology
+  - molecular-dynamics
+  - autodock-vina
+  - webgpu
+  - molstar
+  - rust
+  - tauri
+  - cheminformatics
+references:
+  - type: article
+    title: "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings"
+    authors:
+      - family-names: "Eberhardt"
+        given-names: "Jerome"
+      - family-names: "Santos-Martins"
+        given-names: "Diogo"
+      - family-names: "Tillack"
+        given-names: "Andreas F."
+      - family-names: "Forli"
+        given-names: "Stefano"
+    journal: "Journal of Chemical Information and Modeling"
+    volume: 61
+    issue: 8
+    start: 3891
+    end: 3898
+    year: 2021
+    doi: "10.1021/acs.jcim.1c00203"
+  - type: article
+    title: "AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading"
+    authors:
+      - family-names: "Trott"
+        given-names: "Oleg"
+      - family-names: "Olson"
+        given-names: "Arthur J."
+    journal: "Journal of Computational Chemistry"
+    volume: 31
+    issue: 2
+    start: 455
+    end: 461
+    year: 2010
+    doi: "10.1002/jcc.21334"
+  - type: article
+    title: "Mol* Viewer: modern web app for 3D visualization and analysis of large biomolecular structures"
+    authors:
+      - family-names: "Sehnal"
+        given-names: "David"
+      - family-names: "Bittrich"
+        given-names: "Sebastian"
+      - family-names: "Deshpande"
+        given-names: "Mandar"
+      - family-names: "Svobodová"
+        given-names: "Radka"
+      - family-names: "Berka"
+        given-names: "Karel"
+      - family-names: "Bazgier"
+        given-names: "Václav"
+      - family-names: "Velankar"
+        given-names: "Sameer"
+      - family-names: "Burley"
+        given-names: "Stephen K."
+      - family-names: "Koča"
+        given-names: "Jaroslav"
+      - family-names: "Rose"
+        given-names: "Alexander S."
+    journal: "Nucleic Acids Research"
+    volume: 49
+    issue: "W1"
+    start: "W431"
+    end: "W437"
+    year: 2021
+    doi: "10.1093/nar/gkab314"
+  - type: article
+    title: "Generating triangulated macromolecular surfaces by Euclidean Distance Transform"
+    authors:
+      - family-names: "Xu"
+        given-names: "Dong"
+      - family-names: "Zhang"
+        given-names: "Yang"
+    journal: "PLoS ONE"
+    volume: 4
+    issue: 12
+    year: 2009
+    doi: "10.1371/journal.pone.0008140"
+  - type: article
+    title: "Environment and exposure to solvent of protein atoms. Lysozyme and insulin"
+    authors:
+      - family-names: "Shrake"
+        given-names: "A."
+      - family-names: "Rupley"
+        given-names: "J. A."
+    journal: "Journal of Molecular Biology"
+    volume: 79
+    issue: 2
+    start: 351
+    end: 371
+    year: 1973
+    doi: "10.1016/0022-2836(73)90011-9"

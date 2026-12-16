@@ -1,0 +1,6 @@
+KITE Studio
+Copyright 2026 Zekeriya Düzgün
+
+First-party KITE Studio software (StudioCore, Tauri desktop shell, web workbench, WebGPU path-tracer integration, kite-md, kite-cli, kite-studiod MCP bridge, and .kiteproj format readers/writers) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Bundled or dynamically loaded third-party software components (including Mol*, Three.js, Tauri, AutoDock Vina v1.2.7, Intel Open Image Denoise, and Rust/npm dependencies) retain their respective open-source licenses as documented in THIRD_PARTY_NOTICES.md.

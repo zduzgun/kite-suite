@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.tza binary
+*.png binary
+*.ico binary
+*.icns binary
+*.sixel binary
+kite3/kite3 text eol=lf

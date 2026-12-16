@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+
+[package]
+name = "kite-studio-desktop"
+version = "0.2.1"
+description = "KITE Studio Desktop Shell (Tauri v2 + WebGPU)"
+license = "Apache-2.0"
+edition = "2021"
+
+[lib]
+name = "kite_studio_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+kite-proto = { path = "../../../crates/kite-proto" }
+kite-studio-core = { path = "../../../crates/kite-studio-core" }
+kite-studiod = { path = "../../../crates/kite-studiod" }
+rfd = { version = "0.18", default-features = false, features = ["common-controls-v6", "gtk3"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tokio = { version = "1", features = ["sync", "time"] }

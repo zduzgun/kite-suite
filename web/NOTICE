@@ -1,0 +1,4 @@
+KITE-WEB (Public Announcement Edge Worker)
+Copyright 2026 Zekeriya Düzgün
+
+Website worker code (`worker.mjs`, `build.mjs`) is licensed under Apache-2.0 (`LICENSE`). Domain names (`kite.duzgunlab.com`), visual branding, and `KITE` / `Duzgun Lab` / `AssayHub` word marks are governed separately by `TRADEMARK_POLICY.md`.

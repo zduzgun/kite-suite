@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "KITE3_FROZEN_WEIGHTS_MANIFEST",
+  "release_version": "1.1.0-bfhc01",
+  "generated_at_utc": "2026-11-15T20:06:17.061271+00:00",
+  "description": "Frozen runtime calibrated scoring weights for KITE3 C1 and Arm A engines. Engines resolve src/calibrated_weights.json and src/track2/calibrated_weights.json relative to the runtime working directory (<install_root>/weights). Identical copies are also embedded in engines/c1_windows_port/src/ and engines/arm_a_windows_port/src/ for source builds.",
+  "files": [
+    {
+      "relpath": "src/calibrated_weights.json",
+      "repo_relpath": "weights/src/calibrated_weights.json",
+      "sha256": "5c4df40f36528ada67d18efbd5a5d89c12bb1fdf5842f260ef96d2a136a7666c",
+      "bytes": 2608,
+      "role": "Track 1 / primary physics scoring weights (loaded via src/calibrated_weights.json)"
+    },
+    {
+      "relpath": "src/track2/calibrated_weights.json",
+      "repo_relpath": "weights/src/track2/calibrated_weights.json",
+      "sha256": "ebc7e71a317bbc7359c4a562d6576fc21e8a9389101ddea420e97b5e2e92b69b",
+      "bytes": 2783,
+      "role": "Track 2 scoring weights (loaded via src/track2/calibrated_weights.json)"
+    }
+  ]
+}

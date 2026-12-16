@@ -1,0 +1,12 @@
+[package]
+name = "kite3_sdf_typing"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "SDF ligand preparation and KITE CNN channel typing"
+
+[workspace]
+
+[dependencies]
+apex_ga = { path = "../apex_ga", default-features = false }

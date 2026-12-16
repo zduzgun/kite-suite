@@ -1,0 +1,46 @@
+{
+  "source": "Huey R, Morris GM, Olson AJ, Goodsell DS. A semiempirical free energy force field with charge-based desolvation. J Comput Chem 2007, 28:1145-1152. DOI 10.1002/jcc.20634",
+  "file": "literature/huey2007_autodock4_jcc.pdf",
+  "transcribed": "05.10.2026, PDF sayfa görüntüsünden (dergi s. 1146 ve 1147; PDF s. 2 ve 3)",
+  "equation_2": {
+    "page": 1146,
+    "form": "W_sol * sum_{i,j} (S_i V_j + S_j V_i) * exp(-r_ij^2 / (2 sigma^2))"
+  },
+  "equation_4": {
+    "page": 1147,
+    "form": "S_i = ASP_i + QASP * |q_i|"
+  },
+  "sigma_A": {
+    "value": 3.5,
+    "page": 1147,
+    "text": "As in the original report, the distance weighting factor sigma is set to 3.5 A."
+  },
+  "QASP": {
+    "value": 0.01097,
+    "std_error": 0.00263,
+    "page": 1147,
+    "where": "Table 1 dipnotu"
+  },
+  "ASP": {
+    "page": 1147,
+    "table": "Table 1. Calibration of the Desolvation Model.",
+    "note": "Tablo dipnotu: değerler denklem 2'deki W_sol ile çarpılır.",
+    "values": {
+      "C": {"asp": -0.00143, "std_error": 0.00019},
+      "A": {"asp": -0.00052, "std_error": 0.00012},
+      "N": {"asp": -0.00162, "std_error": 0.00182},
+      "O": {"asp": -0.00251, "std_error": 0.00189},
+      "H": {"asp": 0.00051, "std_error": 0.00052},
+      "S": {"asp": -0.00214, "std_error": 0.00118}
+    }
+  },
+  "other_types": {
+    "page": 1147,
+    "text": "The ASP is assigned to the average of the values from the six atom types used in the calibration and the same QASP is applied."
+  },
+  "contact_radius_A": {
+    "page": 1147,
+    "text": "atomic volumes calculated as a sphere with radius equal to the contact radius (C/A, 2.00; N, 1.75; O, 1.60; S, 2.00)",
+    "values": {"C": 2.00, "A": 2.00, "N": 1.75, "O": 1.60, "S": 2.00}
+  }
+}

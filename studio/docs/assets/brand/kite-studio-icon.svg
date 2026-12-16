@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="KITE Studio Icon">
+  <defs>
+    <linearGradient id="bg-grad" x1="128" y1="80" x2="896" y2="944" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1374f2"/>
+      <stop offset="52%" stop-color="#0b63ce"/>
+      <stop offset="100%" stop-color="#072b61"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="38%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#072b61" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kite-top" x1="256" y1="180" x2="512" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="kite-right" x1="512" y1="180" x2="776" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="kite-teal" x1="360" y1="440" x2="680" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#041737" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded Squircle Icon Container -->
+  <rect x="44" y="44" width="936" height="936" rx="216" fill="url(#bg-grad)"/>
+  <rect x="44" y="44" width="936" height="936" rx="216" fill="url(#glow)"/>
+  <rect x="52" y="52" width="920" height="920" rx="208" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="6"/>
+
+  <!-- Subtle Molecular Grid Orbitals -->
+  <circle cx="512" cy="492" r="320" fill="none" stroke="#93c5fd" stroke-opacity="0.16" stroke-width="4" stroke-dasharray="12 18"/>
+  <circle cx="512" cy="492" r="218" fill="none" stroke="#5eead4" stroke-opacity="0.18" stroke-width="3"/>
+
+  <!-- Aerodynamic Kite-Crystal Geometry -->
+  <g filter="url(#soft-shadow)">
+    <!-- Upper Left Facet -->
+    <polygon points="512,174 238,448 512,506" fill="url(#kite-top)"/>
+    <!-- Upper Right Facet -->
+    <polygon points="512,174 786,448 512,506" fill="url(#kite-right)"/>
+    <!-- Lower Left Wing -->
+    <polygon points="238,448 512,506 512,846" fill="#0f4fa8" fill-opacity="0.68" stroke="#e0f2fe" stroke-opacity="0.45" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Lower Right Teal Wing (Pocket / Ligand Highlight) -->
+    <polygon points="786,448 512,506 512,846" fill="url(#kite-teal)"/>
+
+    <!-- Crisp Molecular Bonds Inside Kite -->
+    <line x1="512" y1="174" x2="512" y2="846" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-opacity="0.88"/>
+    <line x1="238" y1="448" x2="786" y2="448" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-opacity="0.72"/>
+    <line x1="364" y1="322" x2="660" y2="322" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-opacity="0.42"/>
+    <line x1="398" y1="628" x2="626" y2="628" stroke="#99f6e4" stroke-width="6" stroke-linecap="round" stroke-opacity="0.65"/>
+
+    <!-- Canonical Atom Nodes -->
+    <circle cx="512" cy="174" r="30" fill="#ffffff" stroke="#0b63ce" stroke-width="10"/>
+    <circle cx="238" cy="448" r="28" fill="#ffffff" stroke="#0b63ce" stroke-width="10"/>
+    <circle cx="786" cy="448" r="28" fill="#2dd4bf" stroke="#ffffff" stroke-width="9"/>
+    <circle cx="512" cy="506" r="38" fill="#0f766e" stroke="#ffffff" stroke-width="11"/>
+    <circle cx="512" cy="846" r="26" fill="#ffffff" stroke="#0d9488" stroke-width="9"/>
+  </g>
+</svg>

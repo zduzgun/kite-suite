@@ -1,0 +1,7 @@
+kite-judge 2.0.0
+Copyright 2026 Zekeriya Düzgün
+
+This product includes the KITE docking engine and the KITE + Vina pose judge (Apache License 2.0).
+It redistributes unmodified third-party components; their licenses are listed in THIRD_PARTY_LICENSES:
+AutoDock Vina 1.2.7 (Apache-2.0), MMseqs2 18-8cc5c (GPL-3.0, separate unmodified binary), RDKit, LightGBM,
+OpenMM, PDBFixer, Meeko, gemmi, NumPy, SciPy, Numba, llvmlite and CPython 3.13.15.

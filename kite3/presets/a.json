@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "preset_id": "a",
+  "mode": "A",
+  "base_arm": "A",
+  "description": "Frozen KITE3 Arm A native search with S_R8 selector and 0.25 A dedup + 1.50 A symmetry-aware greedy NMS.",
+  "stage2_cnn_rescore": false,
+  "scientific_parameters": {
+    "ensemble_mode": "strategy-b",
+    "selector_mode": "r8_tor_minus3_eclipsed_brake_trace",
+    "tor_prior_alpha": -3.0,
+    "eclipsed_rotor_beta": 6.0,
+    "eclipsed_rotor_tau": 1.0,
+    "s03_beta": 0.0,
+    "s03_delta": 1.5,
+    "walkers": 192,
+    "steps": 50,
+    "cycles": 3,
+    "seed": 20261201,
+    "union_dedup_angstrom": 0.25,
+    "nms_angstrom": 1.5,
+    "max_output_poses": 10
+  }
+}

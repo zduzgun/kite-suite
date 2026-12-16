@@ -1,0 +1,15 @@
+{
+ "mode": "free_kabsch",
+ "crop_neighborhood": 10,
+ "crop_max_tokens": 256,
+ "crop_max_tokens_protein": 200,
+ "crop_max_atoms": 2048,
+ "pocket_condition": false,
+ "recycling_steps": 3,
+ "sampling_steps": 200,
+ "diffusion_samples": 5,
+ "max_parallel_samples": 5,
+ "step_scale": 1.5,
+ "guidance": "none",
+ "rank_by": "confidence_score"
+}

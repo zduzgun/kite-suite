@@ -1,0 +1,8 @@
+**/target/
+**/node_modules/
+**/__pycache__/
+**/dist/
+**/.venv/
+**/.env
+*.pyc
+/apex/models/

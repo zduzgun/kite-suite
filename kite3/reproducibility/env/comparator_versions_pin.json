@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.2.0",
+  "document_id": "KITE3_BFHC01_V9_COMPARATOR_AND_ENVIRONMENT_PIN",
+  "derived_from": [
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/04_environment_and_reproduction/ENVIRONMENT_AND_TOOL_VERSIONS.json",
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/02_prep_and_evaluators/f0_protocol/protocol_freeze.json",
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/01_frozen_engine_source/SOURCE_TO_BINARY_PROVENANCE.json",
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/03_task_tables_and_ledgers/casf271_dev/c22_fold_manifest.json",
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/03_task_tables_and_ledgers/external60/FROZEN_EXTERNAL60_2X2_MANIFEST.json",
+    "KITE3_BFHC01_V9_Reproducibility_Capsule/03_task_tables_and_ledgers/fbench_supp/SPEED_BENCHMARK_FROZEN_PLAN.json"
+  ],
+  "frozen_cohort_seeds_and_invariants": {
+    "fbench": {
+      "release_from": "2023-06-01",
+      "release_to": "2026-09-30",
+      "upstream_historical_selector_rows_in_raw_archive": 1515,
+      "upstream_vs_frozen_panel_note": "In fbench-v1.0.0-bfhc01-upstream-rcsb-raw-downloads.tar.gz, data/bench_f/{manifest.jsonl, selected.jsonl, selected_ids.txt} contain 1,515 historical upstream selector rows/IDs prior to the frozen BFHC-01 1,512-complex panel in BFHC01_FROZEN_PANEL_MANIFEST_PORTABLE.json.",
+      "total_selected_complexes": 1512,
+      "primary_panel_complexes": 1478,
+      "runnable_tasks": 1396,
+      "seeds": [20261201, 20261202, 20261203],
+      "total_runs_per_arm": 4188,
+      "symmetry_valid_evaluated_slots_per_arm": 4083,
+      "prepared_input_archive_member_layout": "<PDB_ID>/{receptor.pdb, query.sdf, box.json, kristal_ligand.sdf} plus PREPARED_INPUTS_1396_MANIFEST.json (kristal_ligand.sdf is strictly for offline post-docking RMSD evaluation and never passed to runtime search)"
+    },
+    "external60": {
+      "complexes": 60,
+      "seeds": [42, 142, 242],
+      "unique_complex_seed_tasks": 180,
+      "kite3_2x2_method_task_evaluation_slots": 720,
+      "kite3_stage1_native_executions": 360,
+      "kite3_stage2_cnn_score_only_rescores": 360,
+      "baseline_column_groups": ["VINA", "QVINA2", "KITE3_R8B"],
+      "baseline_method_task_cells": 540,
+      "wide_table_total_method_column_groups": 7,
+      "wide_table_total_method_task_cells": 1260,
+      "prepared_input_archive_member_layout": "FROZEN_EXTERNAL60_2X2_MANIFEST_PORTABLE.json and prepared_cases/<CASE_ID>/{receptor.pdb, query.sdf, box.json, receptor.pdbqt, ligand.pdbqt, pb22_receptor.pdb}"
+    },
+    "dev271": {
+      "complexes": 271,
+      "seeds": [2026, 2027, 2028],
+      "candidate_pools": 813,
+      "c22_connected_components": 4,
+      "c22_actual_outer_folds": 4,
+      "c22_validation_block_counts_by_fold": [768, 15, 15, 15],
+      "synthetic_conformer_stress_runs": 432
+    },
+    "r06_speed96": {
+      "complexes": 96,
+      "strata_breakdown": "32 similar + 32 known_target_new_ligand + 32 new_target",
+      "seeds": [20261201],
+      "tasks_per_arm": 96,
+      "measured_arms": 8,
+      "derived_stage_sum_rows": 2,
+      "kite3_executable_arms": [
+        "CPU_1_KITE3_ARM_A_4X2",
+        "CPU_2_KITE3_C1_4X2",
+        "HYBRID_1_ARM_A_4X2_PLUS_GNINA_SCORE_ONLY_8GPU",
+        "HYBRID_2_C1_4X2_PLUS_GNINA_SCORE_ONLY_8GPU"
+      ],
+      "comparator_recipe_only_manual_arms": [
+        "CPU_WIN_AUTODOCK_VINA_1_2_7_8X1",
+        "CPU_4_AUTODOCK_VINA_1_2_7_8X1",
+        "CPU_3_GNINA_CNN_SCORING_NONE_8X1",
+        "GPU_1_STANDALONE_GNINA_DEFAULT_8GPU"
+      ],
+      "reference_workstation_isolation": "4 concurrent workers x 2 Rayon threads (--threads 2 --workers 4), optional --cpu-affinity \"0,2,4,6,8,10,12,14\" matching reference workstation 0x00005555 8 P-core isolation"
+    },
+    "cli_smoke_fixture_1a30": {
+      "pdb_id": "1A30",
+      "default_seed": 20261201,
+      "fixture_layout": "fixtures/1a30/{receptor.pdb, query.sdf, box.json, FIXTURE_PROVENANCE.json}"
+    }
+  },
+  "kite3_frozen_engines_and_weights": {
+    "release_version": "1.1.0-bfhc01",
+    "portable_cli_entrypoint": "launcher/kite3_cli.py",
+    "valid_modes": ["C1", "A", "C1+CNN", "A+CNN"],
+    "rust_toolchain": {
+      "historical_claimed_in_capsule_text": "rustc 1.99.1 (58cf8f9c3 2026-10-13) / cargo 1.99.1 (f50f82742 2026-09-29) / LLVM 23.1.1",
+      "actual_probed_and_replay_verified": "rustc 1.99.1 (58cf8f9c3 2026-10-13) / cargo 1.99.1 (f50f82742 2026-09-29) / LLVM 23.1.1 / ziglang 0.15.2 (x86_64-pc-windows-gnu cross-linker)"
+    },
+    "binaries": {
+      "windows_c1_pe": {
+        "archive_relpath": "bin/windows-x86_64/kite3_c1.exe",
+        "size_bytes": 3382784,
+        "sha256": "f18b63cbc71895ede5c3e7f93dbbb308460f12de7b9114a8f29f0d0f0e14811e"
+      },
+      "windows_arm_a_pe": {
+        "archive_relpath": "bin/windows-x86_64/kite3_arm_a.exe",
+        "size_bytes": 3422208,
+        "sha256": "b7707554b80047e771da255f915a7e539ad5ee557ebb597361d06e9e6c2d4c7f"
+      },
+      "linux_c1_elf": {
+        "archive_relpath": "bin/linux-x86_64/kite3_c1",
+        "size_bytes": 3467288,
+        "sha256": "69c4f484bf52b961a0209d80feb7cd8c0bf90b5bb569e7c3eadeb7912b6e47eb"
+      },
+      "linux_arm_a_elf": {
+        "archive_relpath": "bin/linux-x86_64/kite3_arm_a",
+        "size_bytes": 3506480,
+        "sha256": "316aa8ee3c7ab8ee9d5b6c51e5fc9b90e481d8e6724a1c7836d91dc6af330694"
+      },
+      "linux_nms_helper_elf": {
+        "archive_relpath": "bin/linux-x86_64/bfhc01_rust_nms_helper",
+        "size_bytes": 1412592,
+        "sha256": "5967b12f549e9c41b126a737937cf1b37cff95fa38303d706712ecfe507b9a16"
+      }
+    },
+    "weights": {
+      "main_calibrated_weights": {
+        "repo_relpath": "weights/src/calibrated_weights.json",
+        "size_bytes": 2608,
+        "sha256": "5c4df40f36528ada67d18efbd5a5d89c12bb1fdf5842f260ef96d2a136a7666c"
+      },
+      "track2_calibrated_weights": {
+        "repo_relpath": "weights/src/track2/calibrated_weights.json",
+        "size_bytes": 2783,
+        "sha256": "ebc7e71a317bbc7359c4a562d6576fc21e8a9389101ddea420e97b5e2e92b69b"
+      }
+    }
+  },
+  "third_party_comparators": {
+    "gnina": {
+      "historical_claimed_in_capsule_text": "1.3.3 (master:6fe1ce2+, built Oct 22 2025)",
+      "actual_probed_and_replay_verified": "1.3.3 (master:6fe1ce2+, built Oct 22 2025)",
+      "official_asset_name": "gnina.cuda12.8.static",
+      "official_download_url": "https://github.com/gnina/gnina/releases/download/v1.3.3/gnina.cuda12.8.static",
+      "size_bytes": 2056131000,
+      "sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+      "cuda_cudnn_requirement": "Linux x86_64 or WSL2 with NVIDIA GPU driver + CUDA 12.8 runtime + libcudnn.so.9",
+      "kite3_stage2_invocation": "gnina --receptor <receptor.pdb> --ligand <pool_poses.sdf> --score_only --cpu 1 (built-in default_ensemble, zero coordinate modification, followed by bfhc01_rust_nms_helper select-b3)",
+      "standalone_fbench_baseline_invocation": "gnina -r <receptor.pdbqt> -l <query.sdf> --center_x <CX> --center_y <CY> --center_z <CZ> --size_x <SX> --size_y <SY> --size_z <SZ> --exhaustiveness 8 --num_modes 9 --seed <SEED> --cpu 1 -o <out.sdf> --log <gnina.log> (NO --cnn_scoring rescore flag — GNINA 1.3.3 default built-in CNN ensemble runs automatically; R06 arm CPU_3_GNINA_CNN_SCORING_NONE_8X1 passes --cnn_scoring none --no_gpu; on Windows invoked via wsl.exe -d <distro> --exec <linux_gnina_bin> with translated Linux paths)",
+      "execution_status_label": "recipe_only_manual"
+    },
+    "autodock_vina": {
+      "historical_claimed_in_capsule_text": "1.2.7",
+      "actual_probed_and_replay_verified": "1.2.7",
+      "official_repository": "https://github.com/ccsb-scripps/AutoDock-Vina/releases/tag/v1.2.7",
+      "license": "Apache-2.0",
+      "exact_cli_recipe": "vina --receptor <receptor.pdbqt> --ligand <query.pdbqt> --center_x <CX> --center_y <CY> --center_z <CZ> --size_x <SX> --size_y <SY> --size_z <SZ> --exhaustiveness 8 --num_modes 20 --energy_range 5 --cpu 1 --seed <SEED> --out <poses.pdbqt>",
+      "protocol_notes": "External-60 supplies prepared_cases/<CASE_ID>/{receptor.pdbqt, ligand.pdbqt} (seeds 42/142/242); F_Bench requires Meeko 0.8.0 ccd-rigid-zero-charge-v1 conversion from <PDB_ID>/{receptor.pdb, query.sdf} + box coordinates from <PDB_ID>/box.json (seeds 20261201/20261202/20261203; R06 seed 20261201)",
+      "execution_status_label": "recipe_only_manual"
+    },
+    "quickvina2": {
+      "historical_claimed_in_capsule_text": "2.1",
+      "actual_probed_and_replay_verified": "2.1",
+      "official_repository": "https://github.com/QVina/qvina",
+      "license": "Apache-2.0",
+      "protocol_notes": "Evaluated on External-60 (60 complexes x 3 seeds = 180 unique complex-seed tasks, seeds 42/142/242) using prepared_cases/<CASE_ID>/{receptor.pdbqt, ligand.pdbqt} and box.json",
+      "execution_status_label": "recipe_only_manual"
+    },
+    "boltz2": {
+      "historical_claimed_in_capsule_text": "2.2.1",
+      "actual_probed_and_replay_verified": "2.2.1 (locked in boltz_2.2.1.lock)",
+      "official_repository": "https://github.com/jwohlwend/boltz",
+      "license": "MIT",
+      "msa_protocol": "Original frozen MSA archive supplied and SHA-256 verified in MANUSCRIPT_REPRODUCIBILITY/kite_benchf_msas.tar.gz (1,635,360,166 B, SHA-256 fcbe8e37a0c8b0cff78d6b86a92f68cc57a50a23cd8083e7916f41900afda523, 2,503 members across 1,251 unique sequences, MSA_MANIFEST_SHA256.json 3454f65fed14abe3c381c96f8e357f557ced58a6faaea277edc4a51d19d1f5a2)",
+      "sealed_msa_archive": {
+        "deposit_relpath": "MANUSCRIPT_REPRODUCIBILITY/kite_benchf_msas.tar.gz",
+        "size_bytes": 1635360166,
+        "sha256": "fcbe8e37a0c8b0cff78d6b86a92f68cc57a50a23cd8083e7916f41900afda523",
+        "member_count": 2503,
+        "unique_sequence_count": 1251,
+        "msa_manifest_sha256": "3454f65fed14abe3c381c96f8e357f557ced58a6faaea277edc4a51d19d1f5a2",
+        "status": "supplied_and_hash_verified"
+      },
+      "sealed_input_bundle": {
+        "deposit_relpath": "MANUSCRIPT_REPRODUCIBILITY/boltz_colab_package.tar.gz",
+        "size_bytes": 1057582,
+        "sha256": "9ce684d4a2f04dcfcb9b77b3be9e9321773425bdd060ccaf37b5182621d02763",
+        "harness_script": "boltz_package/boltz_runtime.py",
+        "subcommands": [
+          "python boltz_package/boltz_runtime.py verify-msas --bundle <BOLTZ_PACKAGE_DIR> --msas <EXTRACTED_MSAS_DIR>",
+          "python boltz_package/boltz_runtime.py preflight --bundle <BOLTZ_PACKAGE_DIR> --msas <EXTRACTED_MSAS_DIR> --cache <BOLTZ_CACHE_DIR>",
+          "python boltz_package/boltz_runtime.py run --bundle <BOLTZ_PACKAGE_DIR> --msas <EXTRACTED_MSAS_DIR> --cache <BOLTZ_CACHE_DIR> --output <OUT_DIR> --gpu-class <LOCAL|L4|BIG>"
+        ],
+        "underlying_boltz_cli": "boltz predict <case_dir> --cache <cache> --out_dir <raw_out> --seed <SEED> --no_kernels (binds msas/<sha1>.a3m referenced inside boltz_package/cases/<PDB_ID>.yaml across seeds 20261201, 20261202, 20261203; recycling_steps=3, sampling_steps=200, diffusion_samples=1, rank 0)",
+        "status": "supplied_and_hash_verified"
+      },
+      "external_prerequisites": "Boltz-2 v2.2.1 Python package + CUDA GPU runtime + downloadable checkpoint weights (boltz2_conf.ckpt, etc.) pinned in boltz_2.2.1.lock (not bundled inside git/software archives)",
+      "execution_status_label": "archived_harness_supplied_not_reexecuted_gpu",
+      "verification_boundaries": {
+        "inputs_and_msas": "supplied_and_hash_verified",
+        "archived_prediction_evaluation": "tested",
+        "fresh_full_panel_gpu_inference": "not_independently_rerun (full Boltz-2 fresh GPU inference was not re-executed during release packaging)"
+      },
+      "protocol_notes": "diffusion_samples=1, recycling_steps=3, sampling_steps=200, rank 0 per seed across seeds 20261201, 20261202, 20261203 on NVIDIA H100 (80 GB VRAM) on TUBITAK ULAKBIM TRUBA ARF-ACC; evaluated both on shared prepared receptor (<PDB_ID>/receptor.pdb) and auxiliary own co-folded receptor"
+    }
+  },
+  "preparation_and_evaluation_tools": {
+    "python_prep_and_eval_wsl2": {
+      "historical_claimed_in_capsule_text": {
+        "python": "3.13.15",
+        "rdkit": "2025.09.4",
+        "posebusters": "0.6.5",
+        "gemmi": "0.7.5",
+        "meeko": "0.8.0",
+        "pdbfixer": "1.12.0",
+        "numpy": "2.3.5"
+      },
+      "actual_probed_and_replay_verified": {
+        "rdkit": "2025.09.4",
+        "posebusters": "0.6.5",
+        "scipy": "1.17.0",
+        "numpy": "2.3.5",
+        "mmseqs_commit": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+        "plinder_commit": "a59a88668bdede857fc51ef5d3606eb0b0f25504"
+      }
+    },
+    "python_analysis_and_figures": {
+      "historical_claimed_in_capsule_text": {
+        "python": "3.13.5",
+        "numpy": "2.3.1",
+        "scipy": "2.16.0",
+        "pandas": "2.3.1",
+        "matplotlib": "3.10.3"
+      },
+      "actual_probed_and_replay_verified": {
+        "python_stdlib_verifiers": "Python 3.12.10",
+        "python_figure_venv": "Python 3.12.10 (numpy 2.5.4, matplotlib 3.11.2, Pillow 13.0.0, pandas 3.1.1)",
+        "figures4papers_style_reference_commit": "0ddfbd3fc9892e804a3fa01ae46bd0d32617f2aa (CC BY-NC 4.0 style guidance only; no code import or data reuse)"
+      }
+    },
+    "r_statistical_and_grid_figures": {
+      "historical_claimed_in_capsule_text": "R 4.5.2 (2025-10-31 ucrt, x86_64-w64-mingw32) [clerical string in ENVIRONMENT_AND_TOOL_VERSIONS.json]",
+      "actual_probed_and_replay_verified": {
+        "r_version": "R version 4.6.2 (2026-10-29 ucrt)",
+        "data_table": "1.18.6.1",
+        "jsonlite": "2.0.0",
+        "base_packages": ["grid", "grDevices", "stats", "graphics"],
+        "parity_verification": "Reproduces all 9 result files in R_V6/results/ byte-for-byte and across all 7,709 leaf cells with 0 numerical/content mismatches."
+      }
+    },
+    "structural_rendering": {
+      "ucsf_chimerax": "1.12 (find_hbonds distance tolerance 0.4 A, angle tolerance 20 deg for PDB 9VMC Figure 6 overlays)"
+    }
+  }
+}

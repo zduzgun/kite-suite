@@ -1,0 +1,6 @@
+KITE3 (v1.1.0-bfhc01)
+Copyright 2026 Zekeriya Düzgün
+
+First-party KITE3 software (Rust conformational search engines `c1_windows_port`, `arm_a_windows_port`, `bfhc01_rust_nms_helper`, portable Python launcher, calibrated scoring weights, and reproducibility scripts) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Statically linked Rust crates (`rayon`, `serde`, `serde_json`, and transitive crates) are permissively licensed (`MIT OR Apache-2.0`, `Unlicense OR MIT`, `Unicode-3.0`). External comparator binaries (`GNINA v1.3.3`) are not bundled or redistributed; see THIRD_PARTY_NOTICES.md.

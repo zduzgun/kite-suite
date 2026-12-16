@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kite3"
+version = "1.1.0"
+description = "KITE3 Portable Two-Stage Molecular Docking Launcher (C1, A, C1+CNN, A+CNN)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Zekeriya Düzgün"}
+]
+dependencies = []
+
+[project.scripts]
+kite3 = "launcher.kite3_cli:main"
+
+[tool.setuptools]
+packages = ["launcher"]

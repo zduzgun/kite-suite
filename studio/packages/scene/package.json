@@ -1,0 +1,14 @@
+{
+  "name": "@kite-studio/scene",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node test/scene.test.mjs"
+  }
+}

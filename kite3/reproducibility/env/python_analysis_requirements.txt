@@ -1,0 +1,34 @@
+# KITE3 (BFHC-01 / V9) Python Analysis, Plotting & Evaluation Requirements
+# Derived from KITE3_BFHC01_V9_Reproducibility_Capsule/04_environment_and_reproduction/ENVIRONMENT_AND_TOOL_VERSIONS.json
+# and 02_prep_and_evaluators/f0_protocol/protocol_freeze.json.
+#
+# Note:
+# - Stage-1 & Stage-2 capsule integrity and statistical/table/lineage replay
+#   (verify_reproducibility_bundle.py, reproduce_archived_tables_and_stats.py,
+#    verify_capsule_standalone.py, replay_capsule_checks.py, run_10gw_portable_smoke.py)
+#   run on the Python >= 3.11 standard library alone (zero third-party packages required).
+# - Programmatic figure regeneration (reproduce_manuscript_figures.py for Figures 1-6,
+#   Supplementary Figures S1-S4, and TOC) requires numpy, matplotlib, and Pillow.
+#   Optional PDF vector-compositing / glyph-bbox QA uses reportlab, pypdfium2, and pdfplumber
+#   (when absent, reproduce_manuscript_figures.py automatically uses its built-in
+#    Matplotlib + Pillow composite renderer for Figure 6).
+# - Optional Path-2 raw-coordinate chemistry/PoseBusters/P4 re-evaluation requires
+#   rdkit==2025.09.4 and posebusters==0.6.5 (plus gemmi==0.7.5 for F1/F2 prep).
+
+# Core numerical & figure regeneration stack (verified in V9 manuscript build):
+numpy>=2.3.1
+scipy>=1.16.0
+pandas>=2.3.1
+matplotlib>=3.10.3
+Pillow>=11.0.0
+
+# Optional PDF vector composition & CTM font-bbox QA (used by make_v9_figures_all.py):
+# reportlab>=4.2.0
+# pypdfium2>=4.30.0
+# pdfplumber>=0.11.0
+
+# Optional Path-2 structural preparation, symmetry-aware RMSD & PoseBusters evaluation:
+# rdkit==2025.09.4
+# posebusters==0.6.5
+# gemmi==0.7.5
+# meeko==0.8.0
