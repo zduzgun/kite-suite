@@ -1,0 +1,6 @@
+[package]
+name = "apex_math"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "LGPL-2.1-or-later"

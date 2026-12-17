@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+args=()
+for arg in "$@"; do
+    case "$arg" in
+        --target=x86_64-unknown-linux-gnu) ;;
+        *) args+=("$arg") ;;
+    esac
+done
+exec "${KITE_ZIG:-zig}" cc -target x86_64-linux-gnu.2.35 "${args[@]}"

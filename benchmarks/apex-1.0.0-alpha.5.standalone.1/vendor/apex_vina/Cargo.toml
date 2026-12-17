@@ -1,0 +1,16 @@
+[package]
+name = "apex_vina"
+version = "0.2.1"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "Pure-Rust fresh-pose physical docking engine implementing QuickVina 2.1 and GNINA v1.3.3 search policies over shared Vina/smina receptor, ligand, torsion-tree, and grid preparation"
+
+[workspace]
+
+[dependencies]
+carbon_pdb_typing = { path = "../kite3_pdb_typing" }
+
+[[bin]]
+name = "apex_vina_cli"
+path = "src/bin/apex_vina_cli.rs"

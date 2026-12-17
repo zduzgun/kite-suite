@@ -1,9 +1,12 @@
 # KITE Suite
 
+**Reproducing the paper?** Start with [Standard Apex 1.0.0-alpha.5.standalone.1](benchmarks/apex-1.0.0-alpha.5.standalone.1/) for the known-pocket benchmark. [Apex and Apex+ archive builds](benchmarks/apex-1.0.0-alpha.5.standalone.1/replay/) use prepared inputs. The original [alpha.4 component](apex/) remains available.
+
 Open-source tools for protein-ligand docking, pose selection and molecular visualization. Each directory is an independent source project. Run build commands from the component directory. Clone the suite with `git clone https://github.com/zduzgun/kite-suite.git`.
 
 | Project | What it does | Where to start |
 | --- | --- | --- |
+| [Apex study source](benchmarks/apex-1.0.0-alpha.5.standalone.1/) | Known-pocket F_Bench, three seeds and engine subsets | [Build and verify](benchmarks/apex-1.0.0-alpha.5.standalone.1/README.md) |
 | [KITE Apex and Apex+](apex/) | Pool poses from several search methods and rank them with CNNs | [Build and prepare models](apex/README.md) |
 | [KITE Studio](studio/) | Visualize structures, control docking runs and inspect trajectories on desktop or web | [Desktop and web setup](studio/README.md) |
 | [KITE Affinity family](https://github.com/zduzgun/kite-affinity-fast) | Rescore existing poses or combine docking and affinity prediction | [Five command-line programs](https://github.com/zduzgun/kite-affinity-fast/blob/main/FAMILY.md) |

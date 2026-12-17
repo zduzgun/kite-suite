@@ -1,0 +1,34 @@
+[package]
+name = "apex_ga"
+version = "0.1.0"
+edition = "2021"
+license-file = "NOTICE.md"
+publish = false
+description = "KITE-GA (Jones 1997 island GA over a grid ChemPLP score) as a pure-Rust library: the frozen kite_core run core without the PyO3/NumPy runtime"
+
+# Standalone crate: built on its own and as a path dependency of the product.
+[workspace]
+
+[dependencies]
+apex_math = { path = "../apex_math" }
+rand_core = "=0.9.5"
+rand_pcg = "=0.9.0"
+rayon = { version = "1.10", optional = true }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", optional = true }
+sha2 = { version = "=0.10.9", optional = true }
+
+[dev-dependencies]
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
+
+[features]
+standalone-mmff94 = ["mmff94"]
+mmff94 = ["dep:serde_json", "dep:sha2"]
+default = ["parallel", "mmff94"]
+# Independent GA runs of one case spread over a fixed-size rayon pool.
+parallel = ["dep:rayon"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

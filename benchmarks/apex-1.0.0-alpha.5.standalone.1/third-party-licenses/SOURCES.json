@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "name": "nom-language-0.1.0-LICENSE",
+      "url": "https://raw.githubusercontent.com/rust-bakery/nom/2cec1b3e4c9ccac62c902d60c00de6d1549ccbe1/LICENSE",
+      "packages": [
+        "nom-language@0.1.0"
+      ],
+      "sha256": "4dbda04344456f09a7a588140455413a9ac59b6b26a1ef7cdf9c800c012d87f0"
+    },
+    {
+      "name": "tract-0.23.10-LICENSE-APACHE",
+      "url": "https://raw.githubusercontent.com/sonos/tract/6c392b8028fde233e433afd250067125f7c83a22/LICENSE-APACHE",
+      "packages": [
+        "tract-extra@0.23.10",
+        "tract-transformers@0.23.10"
+      ],
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "name": "tract-0.23.10-LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/sonos/tract/6c392b8028fde233e433afd250067125f7c83a22/LICENSE-MIT",
+      "packages": [
+        "tract-extra@0.23.10",
+        "tract-transformers@0.23.10"
+      ],
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    }
+  ],
+  "crate_archives": [
+    {
+      "n": "nom-language",
+      "v": "0.1.0",
+      "digest": "2de2bc5b451bfedaef92c90b8939a8fff5770bdcc1fafd6239d086aab8fa6b29",
+      "lock": true,
+      "inspect": "[]\r\n{\r\n  \"git\": {\r\n    \"sha1\": \"2cec1b3e4c9ccac62c902d60c00de6d1549ccbe1\"\r\n  },\r\n  \"path_in_vcs\": \"nom-language\"\r\n}"
+    },
+    {
+      "n": "tract-extra",
+      "v": "0.23.10",
+      "digest": "da9b3105cbc51d3a24e6b640e18c7d6cdedebeef5b9435a74518e7658ee93578",
+      "lock": true,
+      "inspect": "[]\r\n{\r\n  \"git\": {\r\n    \"sha1\": \"6c392b8028fde233e433afd250067125f7c83a22\",\r\n    \"dirty\": true\r\n  },\r\n  \"path_in_vcs\": \"extra\"\r\n}"
+    },
+    {
+      "n": "tract-transformers",
+      "v": "0.23.10",
+      "digest": "77f24c7b447fb64b64e90b2e8194d33f729efe9022ac9136c10ed2e70abb6de0",
+      "lock": true,
+      "inspect": "[]\r\n{\r\n  \"git\": {\r\n    \"sha1\": \"6c392b8028fde233e433afd250067125f7c83a22\",\r\n    \"dirty\": true\r\n  },\r\n  \"path_in_vcs\": \"transformers\"\r\n}"
+    }
+  ],
+  "note": "Crate files match Cargo.lock. The two tract .cargo_vcs_info.json records mark the working tree as dirty; attached notices come from the declared repository revision, and published manifests declare MIT OR Apache-2.0."
+}

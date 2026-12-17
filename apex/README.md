@@ -1,5 +1,7 @@
 # KITE Apex and Apex+
 
+**Version note.** This directory contains the alpha.4 package. The paper used [1.0.0-alpha.5.standalone.1](../benchmarks/apex-1.0.0-alpha.5.standalone.1/). The [prepared-input replay sources](../benchmarks/apex-1.0.0-alpha.5.standalone.1/replay/) include the Apex+ path.
+
 Build the CPU version from this directory with a current stable Rust toolchain.
 
 ```sh

@@ -1,0 +1,34 @@
+KITE Apex 1.0.0-alpha.5.standalone.1
+Copyright 2026 KITE contributors.
+
+The original KITE portions are available under Apache-2.0. All vendor
+components retain their applicable upstream notices and terms.
+
+This product includes a Rust adaptation of Meeko 0.8.0 under LGPL 2.1.
+The Windows binary additionally includes GNU libc derived math under
+LGPL-2.1-or-later and attributed Sun fdlibm routines. Recipients can
+modify those parts and rebuild the program, including reverse engineering
+to debug such modifications under LGPL 2.1 section 6. See RELINKING.md.
+
+For GNINA, libmolgrid, QVina, RDKit, LAPACK, OpenBLAS, Boost, the O’Neill
+and NumPy SeedSequence, and Arm see PROVENANCE.md and the vendor notices.
+
+Windows math includes portions of glibc with notices in the matching source.
+The Sun fdlibm notice retained in the Windows math adaptation reads:
+
+Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+Developed at SunPro, a Sun Microsystems, Inc. business.
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+
+The expm1 polynomial ordering was modified by Naohiko Shimizu/Tokai
+University, Japan, 1997/08/25. Fused operations below follow glibc's
+x86-64 FMA implementation as selected on the Linux reference CPU.
+
+Local standalone CPU prototype
+The standalone-cpu build embeds the three GNINA v1.3.3 ONNX files and the
+RDKit-derived MMFF94 parameter data for internal evaluation. The base source
+archive and standalone patch contain no model weights or MMFF94 table data.
+The redistribution basis for these embedded data remains unconfirmed.

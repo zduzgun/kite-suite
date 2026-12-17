@@ -1,0 +1,25 @@
+KITE Apex | Copyright 2026 KITE contributors.
+F_Bench prepared-input edition, 2026-12-13. The original search and scoring code uses the supplied ligand branches and system math. The Meeko adaptation, Windows glibc adaptations and embedded model and parameter data are excluded. Third-party rights and all prior grants remain in force.
+
+
+Earlier Apache-2.0 grants remain in effect on the covered portions. See the vendor notices for GNINA, libmolgrid, QVina, RDKit, LAPACK, OpenBLAS, Boost, NumPy, O’Neill and Arm.
+
+Historical credits for the reference builds only:
+The Sun fdlibm notice retained in the Windows math adaptation reads:
+
+Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+Developed at SunPro, a Sun Microsystems, Inc. business.
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+
+The expm1 polynomial ordering was modified by Naohiko Shimizu/Tokai
+University, Japan, 1997/08/25. Fused operations below follow glibc's
+x86-64 FMA implementation as selected on the Linux reference CPU.
+
+Local standalone CPU prototype
+The standalone-cpu build embeds the three GNINA v1.3.3 ONNX files and the
+RDKit-derived MMFF94 parameter data for internal evaluation. The base source
+archive and standalone patch contain no model weights or MMFF94 table data.
+The redistribution basis for these embedded data remains unconfirmed.

@@ -1,0 +1,11 @@
+[package]
+name = "carbon_pdb_typing"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+description = "Pure-Rust std-only receptor PDB atom typer for GNINA v1.3.3 (14 receptor channels 0..13)"
+
+[workspace]
+
+[dependencies]

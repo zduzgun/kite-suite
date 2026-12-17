@@ -1,5 +1,7 @@
 # Source snapshots · 16 December 2026
 
+**17 December 2026 update.** [Apex 1.0.0-alpha.5.standalone.1](benchmarks/apex-1.0.0-alpha.5.standalone.1/) preserves the study source independently of the earlier snapshots below. See the [SHA-256 list](benchmarks/apex-1.0.0-alpha.5.standalone.1/SOURCE.sha256) and [Linux replay variants](benchmarks/apex-1.0.0-alpha.5.standalone.1/replay/).
+
 The identifiers below document source provenance. Use the public suite commit to pin a checkout. Only software and supporting assets were selected. Local path defaults and deployment addresses were replaced with examples, and package documentation was adapted for this layout.
 
 | Component | Source revision |
